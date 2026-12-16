@@ -1,0 +1,107 @@
+{
+  "longitude": 74.3069039,
+  "input_id": "ab469aa8-1cc8-488b-98da-acffd0d71490",
+  "link": "https://www.google.com/maps/place/R.A.K+Law+Firm/data=!4m7!3m6!1s0x39191dfcec8d945d:0xc80069776ffaa6b!8m2!3d31.592793!4d74.3069039!16s%2Fg%2F11p5hrrnyn!19sChIJXZSN7PwdGTkRa6r_dpcGgAw?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "900727173080394347",
+  "title": "R.A.K Law Firm",
+  "categories": [
+    "Law firm",
+    "Family law attorney",
+    "Legal services"
+  ],
+  "category": "Law firm",
+  "address": "Office No.2, 2nd Floor, Shahid Pervaiz Building, 6 Ravi Rd, Ravi Park, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "8 AM–6 PM"
+    ],
+    "Monday": [
+      "8 AM–6 PM"
+    ],
+    "Saturday": [
+      "8 AM–6 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "8 AM–6 PM"
+    ],
+    "Tuesday": [
+      "8 AM–6 PM"
+    ],
+    "Wednesday": [
+      "8 AM–6 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 301 4242842",
+  "plus_code": "H8V4+4Q Lahore, Pakistan",
+  "review_count": 1,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "latitude": 31.592792999999997,
+  "longtitude": 74.3069039,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191dfcec8d945d:0xc80069776ffaa6b",
+  "street_view_url": "",
+  "place_id": "ChIJXZSN7PwdGTkRa6r_dpcGgAw",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "101300212456499259186",
+    "name": "R.A.K Law Firm (Owner)",
+    "link": "https://www.google.com/maps/contrib/101300212456499259186"
+  },
+  "complete_address": {
+    "borough": "Ravi Park",
+    "street": "Office No.2, 2nd Floor, Shahid Pervaiz Building, 6 Ravi Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Rana Muhammad Atif Karamat",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXHUL556d-NKfNvs_mrcIupimtFh34IrQQhsxGC-JOc3wWNS8Su=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Very Experienced & Energetic Lawyers.",
+      "Images": null,
+      "When": "5 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ2N3FDZGlnRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/113312980538212200350/reviews?hl=en-US",
+      "posted_at_unix_micros": 1632980303974524,
+      "updated_at_unix_micros": 1632980303974524,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Very Experienced & Energetic Lawyers.",
+      "text_translated": "",
+      "published_at": "2021-09-30T05:38:23.974524Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
